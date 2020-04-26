@@ -29,9 +29,9 @@ This section is used to inform about portal status (created, updated, deleted, l
 * **`deleted`** - the message when portal is deleted
 * **`not-found`** - the message when the portal could not be found
 * **`list`**
-    * `title` is the title of the list
-    * `name` field is used to show how the name of the portal is showed in the list
-    * `splitter` is used to split the portal names in the list
+    * **`title`** - the title of the list
+    * **`name`** - how the name of the portal is showed in the list
+    * **`splitter`** - how to split the portal names in the list
 
 ###### Example
 ```YAML
